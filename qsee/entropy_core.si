@@ -1,0 +1,54 @@
+::seed
+𓂀-Origin-Sigil𓂀
+# Define the foundational symbolic glyph or entropy starting state
+
+::time
+flow=forward+∞
+anchor=alpha_burst
+loop=false
+# Set initial temporal direction and whether time cycles
+
+::flow
+- expand     : inject entropy using +3 symbolic mutation
+- fracture   : reorder symbolic glyphs lexicographically
+- invert     : reverse symbol sequence (temporal backflip)
+# Define transformation instructions for entropy manipulation
+
+::interlock
+target=./decoded/phase3.si
+mode=non-destructive
+sync_on_anchor=true
+# Link to another .si file for symbolic resonance or state binding
+
+::echo
+[t0] INIT  → entropy_core initialized
+[t1] FLOW  → expand activated at anchor
+# Log notable symbolic or temporal events
+
+::evolve
+trigger:
+  entropy_level >= 0.66
+  AND time.flow == "forward+∞"
+  AND interlock.sync_state == "unstable"
+
+mutation_rules:
+  - if flow.contains("fracture") → append flow.expand
+  - if time.loop == false       → insert time.loop = true
+
+resonance_hooks:
+  - if interlock.target matches seed → amplify entropy_level by 0.1
+  - log to echo: "⚠ Resonance pulse detected at {timestamp}"
+
+convergence_goal:
+  flow = ["expand", "fracture", "invert"]
+  entropy_level → decay < 0.05
+  state = "stable"
+# Conditional logic that mutates this file based on symbolic state
+
+::meta
+author="RLooney"
+version="0.1-pre"
+purpose="Chrono-symbolic entropy controller for modular evolution"
+evolve=true
+# Metadata for tracking authorship and philosophical purpose
+

@@ -1,0 +1,88 @@
+# Sigil File System - LooneyRichie
+# Temporal Cryptographic File System with Living Entities
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing files (but keep example sigils)
+test*.si
+temp*.si
+debug*.si
+experimental*.si
+
+# Generated sigil files from testing
+*_timed_mythos.py
+*_mythos.py
+*_decompiled.si
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Log files
+*.log
+temporal_history.json
+qsee_state.json
+
+# Compiled binaries for testing
+test_binary
+test_executable
+*.exe
+*.out
+
+# Documentation builds
+docs/_build/
+*.pdf
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Keep important example files
+!example.py
+!art.py
+!sigil.py
+!qsee/
+!*.md
+!LICENSE
+
+# Keep core sigil files that are part of the system
+!entropy_core.si
+!one.si
+!test0.si
+!test1.si
+!test2.si
+!y.si
+
+# Distribution files
+dist/
+build/
+*.egg-info/
